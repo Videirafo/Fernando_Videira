@@ -9,7 +9,7 @@ description = "CLI to audit public GitHub repository health using the official R
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-  "httpx==0.28.1",
+  "httpx==0.29.0",
 ]
 
 [project.optional-dependencies]
